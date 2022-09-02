@@ -10,7 +10,10 @@ We are addressing the problem by ensuring that our Workload Management System fo
 
 Team Members and Our Roles!
 
-Lee Hong Sheen - Team Lead\n
-Muhammad Ismael Osman - UI/UX Designer\n
-Toh Zheng Hui - Full Stack Developer\n
-Marcus Oh - QA Engineer\n
+Lee Hong Sheen - Team Lead
+
+Muhammad Ismael Osman - UI/UX Designer
+
+Toh Zheng Hui - Full Stack Developer
+
+Marcus Oh - QA Engineer
